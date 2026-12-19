@@ -15,6 +15,7 @@ RUN set -e; \
     cp -r "$SRC"/. /usr/share/nginx/html/; \
     cd /usr/share/nginx/html; \
     rm -rf Dockerfile nginx.conf docker-entrypoint.d README.md; \
+    chmod -R u=rwX,go=rX /usr/share/nginx/html; \
     rm -rf /tmp/site /tmp/site.zip
 
 EXPOSE 80
