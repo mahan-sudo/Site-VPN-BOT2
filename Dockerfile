@@ -14,7 +14,7 @@ RUN set -e; \
     rm -f /etc/nginx/conf.d/default.conf; \
     cp -r "$SRC"/. /usr/share/nginx/html/; \
     cd /usr/share/nginx/html; \
-    rm -rf Dockerfile nginx.conf docker-entrypoint.d README.md; \
+    rm -rf Dockerfile nginx.conf docker-entrypoint.d README.md tools; \
     chmod -R u=rwX,go=rX /usr/share/nginx/html; \
     rm -rf /tmp/site /tmp/site.zip
 
